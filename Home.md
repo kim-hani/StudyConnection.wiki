@@ -1,14 +1,13 @@
 # Study Connection 프로젝트 개발
 
 ## 1주차
-- [ ] Git Hub Repository 생성/연동
-- [ ] URI 설계
-- [ ] 스터디 게시물 CRUD + Junit Test
-- [ ] 채팅방 개설 구현 + Junit Test
-- [ ] 스터디 게시물(메인페이지) 화면 구현
-- [ ] 스터디 상세(개별페이지) 화면 구현
-- [ ] 기능 명세서 작성
-- [ ] 기술 명세서 작성
+- [x] Git Hub Repository 생성/연동
+- [ ] 스터디 게시물 CRUD + Junit Test / 2주차까지
+- [x] 채팅방 개설 구현 + Junit Test
+- [ ] 스터디 게시물(메인페이지) 화면 구현 / 2주차까지
+- [ ] 스터디 상세(개별페이지) 화면 구현 / 2주차까지
+- [x] 기능 명세서 작성
+- [x] 기술 명세서 작성
 
 ## 2주차
 - [ ] 스터디 댓글 CRUD + Junit Test
